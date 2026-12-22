@@ -6,7 +6,7 @@ public class FloorPlanRotator{
             {4, 5, 6},
             {7, 8, 9}
         };
-        List<List<Integer>> list=new ArrayList<>();
+        List<Integer> list=new ArrayList<>();
         for(int i=0;i<arr.length;i++){
             for(int j=arr.length-1;j>=0;j--){
                 list.add(arr[j][i]);
